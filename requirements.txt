@@ -1,0 +1,8 @@
+python-binance==1.0.19
+requests==2.31.0
+schedule==1.2.0
+pandas==2.0.3
+TA-Lib==0.4.28
+numpy==1.24.3
+flask==2.3.3  # EKLENDİ: Flask kütüphanesi
+python-dotenv==1.0.0  # EKLENDİ: Environment variables için
